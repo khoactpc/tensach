@@ -1,0 +1,5 @@
+{
+  "name": "Trích xuất thông tin sách",
+  "description": "Một ứng dụng web cho phép người dùng tải lên hình ảnh của một cuốn sách và sử dụng Gemini AI để tự động trích xuất thông tin chi tiết như tên sách, tác giả, nhà sách, nơi sản xuất, năm sản xuất và giá tiền, sau đó hiển thị trong một bảng có cấu trúc.",
+  "requestFramePermissions": []
+}
